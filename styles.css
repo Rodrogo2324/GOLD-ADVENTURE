@@ -226,6 +226,7 @@ a {
 
 .intro-section,
 .market-section,
+.business-section,
 .services-section,
 .shorts-section {
   width: min(1180px, calc(100% - 2rem));
@@ -337,6 +338,7 @@ a {
 }
 
 .insight-card,
+.contract-card,
 .service-panel,
 .short-card {
   border: 1px solid rgba(217, 164, 65, 0.26);
@@ -365,6 +367,81 @@ a {
 }
 
 .insight-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.business-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 1.2rem;
+  align-items: stretch;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid rgba(244, 216, 132, 0.35);
+  border-radius: 34px;
+  background:
+    linear-gradient(135deg, rgba(217, 164, 65, 0.16), rgba(5, 5, 5, 0.2)),
+    radial-gradient(circle at top right, rgba(244, 216, 132, 0.18), transparent 20rem),
+    rgba(8, 8, 8, 0.86);
+  box-shadow: var(--shadow);
+}
+
+.business-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.business-section .section-heading {
+  margin-bottom: 0;
+}
+
+.contract-highlight {
+  padding: 1.4rem;
+  border: 1px solid rgba(217, 164, 65, 0.42);
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.38);
+}
+
+.contract-highlight strong,
+.contract-card span {
+  color: var(--gold-light);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.contract-highlight p {
+  margin: 0.7rem 0 0;
+  color: #eee4cc;
+  line-height: 1.75;
+}
+
+.contract-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.contract-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 1.35rem;
+  border-radius: 24px;
+}
+
+.contract-card h3 {
+  margin: 0.8rem 0;
+  color: var(--white);
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.contract-card p {
   margin: 0;
   color: var(--muted);
   line-height: 1.7;
@@ -554,7 +631,12 @@ a {
   }
 
   .insight-grid,
+  .business-section,
   .services-section {
+    grid-template-columns: 1fr;
+  }
+
+  .contract-grid {
     grid-template-columns: 1fr;
   }
 
